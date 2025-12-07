@@ -1,0 +1,6 @@
+[submodule "RandomCodeAPI"]
+	path = RandomCodeAPI
+	url = https://github.com/Skyfall1235/RandomCodeAPI
+[submodule "RandomCode-Frontend"]
+	path = RandomCode-Frontend
+	url = https://github.com/Skyfall1235/RandomCode-Frontend
